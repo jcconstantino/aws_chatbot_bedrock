@@ -1,0 +1,222 @@
+<mxfile host="app.diagrams.net" modified="2026-04-14T14:45:00.000Z" agent="draw.io" version="24.0.0">
+  <diagram name="HRIS Chatbot Architecture" id="hris-chatbot-arch">
+    <mxGraphModel dx="1800" dy="1050" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <!-- Title -->
+        <mxCell id="title" value="HRIS Chatbot — ClickOps Deployment Architecture (S3 Knowledge Base)" style="text;html=1;fontSize=20;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="300" y="15" width="900" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" value="HR Assistant Chatbot — Serverless, pay-per-use, deployed via AWS Console" style="text;html=1;fontSize=12;fontStyle=2;align=center;verticalAlign=middle;fontColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="400" y="50" width="700" height="25" as="geometry" />
+        </mxCell>
+
+        <!-- ==================== END USER ==================== -->
+        <mxCell id="user" value="Employee / HR Staff" style="shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.user;labelBackgroundColor=none;sketch=0;fontStyle=1;fontSize=12;verticalLabelPosition=bottom;verticalAlign=top;" vertex="1" parent="1">
+          <mxGeometry x="40" y="370" width="60" height="60" as="geometry" />
+        </mxCell>
+
+        <!-- ==================== FRONTEND HOSTING ==================== -->
+        <mxCell id="hosting-group" value="Phase 7 — Frontend Hosting" style="points=[[0,0],[0.25,0],[0.5,0],[0.75,0],[1,0],[1,0.25],[1,0.5],[1,0.75],[1,1],[0.75,1],[0.5,1],[0.25,1],[0,1],[0,0.75],[0,0.5],[0,0.25]];outlineConnect=0;gradientColor=none;html=1;whiteSpace=wrap;fontSize=12;fontStyle=1;shape=mxgraph.aws4.group;grIcon=mxgraph.aws4.group_security_group;strokeColor=#147EBA;fillColor=#E6F2FA;verticalAlign=top;align=center;spacingTop=5;" vertex="1" parent="1">
+          <mxGeometry x="150" y="300" width="200" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="cloudfront" value="Amazon CloudFront" style="shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.cloudfront;labelBackgroundColor=none;sketch=0;fontStyle=1;fontSize=11;verticalLabelPosition=bottom;verticalAlign=top;" vertex="1" parent="1">
+          <mxGeometry x="170" y="355" width="50" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="s3-web" value="S3 Bucket (HRIS Website)" style="shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.s3;labelBackgroundColor=none;sketch=0;fontStyle=1;fontSize=11;verticalLabelPosition=bottom;verticalAlign=top;" vertex="1" parent="1">
+          <mxGeometry x="280" y="355" width="50" height="50" as="geometry" />
+        </mxCell>
+
+        <!-- ==================== AWS CLOUD ==================== -->
+        <mxCell id="aws-cloud" value="AWS Cloud" style="points=[[0,0],[0.25,0],[0.5,0],[0.75,0],[1,0],[1,0.25],[1,0.5],[1,0.75],[1,1],[0.75,1],[0.5,1],[0.25,1],[0,1],[0,0.75],[0,0.5],[0,0.25]];outlineConnect=0;gradientColor=none;html=1;whiteSpace=wrap;fontSize=14;fontStyle=1;shape=mxgraph.aws4.group;grIcon=mxgraph.aws4.group_aws_cloud_alt;strokeColor=#232F3E;fillColor=none;verticalAlign=top;align=center;spacingTop=5;" vertex="1" parent="1">
+          <mxGeometry x="390" y="85" width="1100" height="770" as="geometry" />
+        </mxCell>
+
+        <!-- ===== API LAYER ===== -->
+        <mxCell id="api-group" value="Phase 4-5 — API Layer (Serverless)" style="points=[[0,0],[0.25,0],[0.5,0],[0.75,0],[1,0],[1,0.25],[1,0.5],[1,0.75],[1,1],[0.75,1],[0.5,1],[0.25,1],[0,1],[0,0.75],[0,0.5],[0,0.25]];outlineConnect=0;gradientColor=none;html=1;whiteSpace=wrap;fontSize=12;fontStyle=1;shape=mxgraph.aws4.group;grIcon=mxgraph.aws4.group_security_group;strokeColor=#7AA116;fillColor=#F2F6E8;verticalAlign=top;align=center;spacingTop=5;" vertex="1" parent="1">
+          <mxGeometry x="420" y="290" width="280" height="220" as="geometry" />
+        </mxCell>
+        <mxCell id="apigw" value="Amazon API Gateway (REST API)" style="shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.api_gateway;labelBackgroundColor=none;sketch=0;fontStyle=1;fontSize=11;verticalLabelPosition=bottom;verticalAlign=top;" vertex="1" parent="1">
+          <mxGeometry x="440" y="345" width="55" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="lambda" value="AWS Lambda (Query Handler)" style="shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.lambda;labelBackgroundColor=none;sketch=0;fontStyle=1;fontSize=11;verticalLabelPosition=bottom;verticalAlign=top;" vertex="1" parent="1">
+          <mxGeometry x="600" y="345" width="55" height="55" as="geometry" />
+        </mxCell>
+
+        <!-- ===== AMAZON BEDROCK ===== -->
+        <mxCell id="bedrock-group" value="Phase 1 and 3 — Amazon Bedrock" style="points=[[0,0],[0.25,0],[0.5,0],[0.75,0],[1,0],[1,0.25],[1,0.5],[1,0.75],[1,1],[0.75,1],[0.5,1],[0.25,1],[0,1],[0,0.75],[0,0.5],[0,0.25]];outlineConnect=0;gradientColor=none;html=1;whiteSpace=wrap;fontSize=12;fontStyle=1;shape=mxgraph.aws4.group;grIcon=mxgraph.aws4.group_security_group;strokeColor=#AA5BDB;fillColor=#F5EEFA;verticalAlign=top;align=center;spacingTop=5;" vertex="1" parent="1">
+          <mxGeometry x="750" y="180" width="380" height="420" as="geometry" />
+        </mxCell>
+        <mxCell id="kb" value="Knowledge Base (RAG Engine)" style="shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.machine_learning;labelBackgroundColor=none;sketch=0;fontStyle=1;fontSize=11;verticalLabelPosition=bottom;verticalAlign=top;" vertex="1" parent="1">
+          <mxGeometry x="790" y="330" width="55" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="embedding" value="Titan Embeddings G1 - Text" style="shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.machine_learning;labelBackgroundColor=none;sketch=0;fontStyle=1;fontSize=11;verticalLabelPosition=bottom;verticalAlign=top;" vertex="1" parent="1">
+          <mxGeometry x="950" y="230" width="55" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="llm" value="Amazon Nova Lite (LLM)" style="shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.machine_learning;labelBackgroundColor=none;sketch=0;fontStyle=1;fontSize=11;verticalLabelPosition=bottom;verticalAlign=top;" vertex="1" parent="1">
+          <mxGeometry x="950" y="440" width="55" height="55" as="geometry" />
+        </mxCell>
+
+        <!-- ===== VECTOR STORE ===== -->
+        <mxCell id="vector-group" value="Vector Store (Auto-provisioned)" style="points=[[0,0],[0.25,0],[0.5,0],[0.75,0],[1,0],[1,0.25],[1,0.5],[1,0.75],[1,1],[0.75,1],[0.5,1],[0.25,1],[0,1],[0,0.75],[0,0.5],[0,0.25]];outlineConnect=0;gradientColor=none;html=1;whiteSpace=wrap;fontSize=12;fontStyle=1;shape=mxgraph.aws4.group;grIcon=mxgraph.aws4.group_security_group;strokeColor=#DF8C42;fillColor=#FEF4E8;verticalAlign=top;align=center;spacingTop=5;" vertex="1" parent="1">
+          <mxGeometry x="1190" y="220" width="190" height="170" as="geometry" />
+        </mxCell>
+        <mxCell id="opensearch" value="Amazon OpenSearch Serverless" style="shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.elasticsearch_service;labelBackgroundColor=none;sketch=0;fontStyle=1;fontSize=11;verticalLabelPosition=bottom;verticalAlign=top;" vertex="1" parent="1">
+          <mxGeometry x="1255" y="260" width="55" height="55" as="geometry" />
+        </mxCell>
+
+        <!-- ===== S3 HR DOCUMENTS ===== -->
+        <mxCell id="docs-group" value="Phase 2 — HR Document Storage" style="points=[[0,0],[0.25,0],[0.5,0],[0.75,0],[1,0],[1,0.25],[1,0.5],[1,0.75],[1,1],[0.75,1],[0.5,1],[0.25,1],[0,1],[0,0.75],[0,0.5],[0,0.25]];outlineConnect=0;gradientColor=none;html=1;whiteSpace=wrap;fontSize=12;fontStyle=1;shape=mxgraph.aws4.group;grIcon=mxgraph.aws4.group_security_group;strokeColor=#3F8624;fillColor=#F2F6E8;verticalAlign=top;align=center;spacingTop=5;" vertex="1" parent="1">
+          <mxGeometry x="1190" y="480" width="190" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="s3-docs" value="S3 Bucket (HR Documents — Handbook, Policies, Benefits, Payroll)" style="shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.s3;labelBackgroundColor=none;sketch=0;fontStyle=1;fontSize=11;verticalLabelPosition=bottom;verticalAlign=top;" vertex="1" parent="1">
+          <mxGeometry x="1255" y="520" width="55" height="55" as="geometry" />
+        </mxCell>
+
+        <!-- ===== OBSERVABILITY ===== -->
+        <mxCell id="obs-group" value="Phase 9 — Observability" style="points=[[0,0],[0.25,0],[0.5,0],[0.75,0],[1,0],[1,0.25],[1,0.5],[1,0.75],[1,1],[0.75,1],[0.5,1],[0.25,1],[0,1],[0,0.75],[0,0.5],[0,0.25]];outlineConnect=0;gradientColor=none;html=1;whiteSpace=wrap;fontSize=12;fontStyle=1;shape=mxgraph.aws4.group;grIcon=mxgraph.aws4.group_security_group;strokeColor=#E7157B;fillColor=#FCE8F2;verticalAlign=top;align=center;spacingTop=5;" vertex="1" parent="1">
+          <mxGeometry x="420" y="600" width="280" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="cloudwatch" value="Amazon CloudWatch (Logs and Alarms)" style="shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.cloudwatch;labelBackgroundColor=none;sketch=0;fontStyle=1;fontSize=11;verticalLabelPosition=bottom;verticalAlign=top;" vertex="1" parent="1">
+          <mxGeometry x="530" y="645" width="55" height="55" as="geometry" />
+        </mxCell>
+
+        <!-- ==================== ARROWS: USER to FRONTEND ==================== -->
+        <mxCell id="e-user-cf" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#0073BB;strokeWidth=2;" edge="1" source="user" target="cloudfront" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+          <mxCell value="HTTPS" style="edgeLabel;fontSize=10;fontStyle=1;fontColor=#0073BB;" vertex="1" connectable="0" as="label"><mxGeometry relative="1" as="geometry" /></mxCell>
+        </mxCell>
+        <mxCell id="e-cf-s3web" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#0073BB;strokeWidth=2;" edge="1" source="cloudfront" target="s3-web" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+          <mxCell value="OAC" style="edgeLabel;fontSize=9;fontStyle=2;fontColor=#0073BB;" vertex="1" connectable="0" as="label"><mxGeometry relative="1" as="geometry" /></mxCell>
+        </mxCell>
+
+        <!-- ==================== ARROWS: USER QUERY FLOW (Blue) ==================== -->
+        <mxCell id="e1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#0073BB;strokeWidth=2;" edge="1" source="user" target="apigw" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points"><mxPoint x="70" y="470" /><mxPoint x="400" y="470" /><mxPoint x="400" y="373" /></Array>
+          </mxGeometry>
+          <mxCell value="1. POST /query" style="edgeLabel;fontSize=10;fontStyle=1;fontColor=#0073BB;" vertex="1" connectable="0" as="label"><mxGeometry relative="1" as="geometry" /></mxCell>
+        </mxCell>
+        <mxCell id="e2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#0073BB;strokeWidth=2;" edge="1" source="apigw" target="lambda" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+          <mxCell value="2. Invoke" style="edgeLabel;fontSize=10;fontStyle=1;fontColor=#0073BB;" vertex="1" connectable="0" as="label"><mxGeometry relative="1" as="geometry" /></mxCell>
+        </mxCell>
+        <mxCell id="e3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#0073BB;strokeWidth=2;" edge="1" source="lambda" target="kb" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+          <mxCell value="3. RetrieveAndGenerate" style="edgeLabel;fontSize=10;fontStyle=1;fontColor=#0073BB;" vertex="1" connectable="0" as="label"><mxGeometry relative="1" as="geometry" /></mxCell>
+        </mxCell>
+        <mxCell id="e4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#0073BB;strokeWidth=2;" edge="1" source="kb" target="embedding" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+          <mxCell value="4. Query to Vector" style="edgeLabel;fontSize=10;fontStyle=1;fontColor=#0073BB;" vertex="1" connectable="0" as="label"><mxGeometry relative="1" as="geometry" /></mxCell>
+        </mxCell>
+        <mxCell id="e5" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#0073BB;strokeWidth=2;" edge="1" source="embedding" target="opensearch" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+          <mxCell value="5. Semantic Search" style="edgeLabel;fontSize=10;fontStyle=1;fontColor=#0073BB;" vertex="1" connectable="0" as="label"><mxGeometry relative="1" as="geometry" /></mxCell>
+        </mxCell>
+        <mxCell id="e6" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#0073BB;strokeWidth=2;dashed=1;" edge="1" source="opensearch" target="kb" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points"><mxPoint x="1283" y="430" /><mxPoint x="818" y="430" /></Array>
+          </mxGeometry>
+          <mxCell value="6. Relevant Chunks" style="edgeLabel;fontSize=10;fontStyle=1;fontColor=#0073BB;" vertex="1" connectable="0" as="label"><mxGeometry relative="1" as="geometry" /></mxCell>
+        </mxCell>
+        <mxCell id="e7" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#0073BB;strokeWidth=2;" edge="1" source="kb" target="llm" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+          <mxCell value="7. Augmented Prompt" style="edgeLabel;fontSize=10;fontStyle=1;fontColor=#0073BB;" vertex="1" connectable="0" as="label"><mxGeometry relative="1" as="geometry" /></mxCell>
+        </mxCell>
+        <mxCell id="e8" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#0073BB;strokeWidth=2;dashed=1;" edge="1" source="llm" target="lambda" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points"><mxPoint x="978" y="560" /><mxPoint x="628" y="560" /></Array>
+          </mxGeometry>
+          <mxCell value="8. Answer + Citations" style="edgeLabel;fontSize=10;fontStyle=1;fontColor=#0073BB;" vertex="1" connectable="0" as="label"><mxGeometry relative="1" as="geometry" /></mxCell>
+        </mxCell>
+
+        <!-- ==================== ARROWS: DATA INGESTION (Green) ==================== -->
+        <mxCell id="g1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#3F8624;strokeWidth=2;" edge="1" source="s3-docs" target="kb" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points"><mxPoint x="1150" y="548" /><mxPoint x="1150" y="640" /><mxPoint x="818" y="640" /><mxPoint x="818" y="430" /></Array>
+          </mxGeometry>
+          <mxCell value="A. Sync / Ingest (On-demand or Scheduled)" style="edgeLabel;fontSize=10;fontStyle=1;fontColor=#3F8624;" vertex="1" connectable="0" as="label"><mxGeometry relative="1" as="geometry" /></mxCell>
+        </mxCell>
+        <mxCell id="g2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#3F8624;strokeWidth=2;dashed=1;" edge="1" source="kb" target="opensearch" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points"><mxPoint x="818" y="200" /><mxPoint x="1283" y="200" /></Array>
+          </mxGeometry>
+          <mxCell value="B. Chunk, Embed, Index" style="edgeLabel;fontSize=10;fontStyle=1;fontColor=#3F8624;" vertex="1" connectable="0" as="label"><mxGeometry relative="1" as="geometry" /></mxCell>
+        </mxCell>
+
+        <!-- ==================== ARROWS: MONITORING (Gray) ==================== -->
+        <mxCell id="m1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#999999;strokeWidth=1;dashed=1;" edge="1" source="lambda" target="cloudwatch" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points"><mxPoint x="628" y="530" /><mxPoint x="558" y="530" /></Array>
+          </mxGeometry>
+          <mxCell value="Logs" style="edgeLabel;fontSize=9;fontStyle=2;fontColor=#999999;" vertex="1" connectable="0" as="label"><mxGeometry relative="1" as="geometry" /></mxCell>
+        </mxCell>
+        <mxCell id="m2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#999999;strokeWidth=1;dashed=1;" edge="1" source="apigw" target="cloudwatch" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points"><mxPoint x="468" y="530" /><mxPoint x="558" y="530" /></Array>
+          </mxGeometry>
+          <mxCell value="Metrics" style="edgeLabel;fontSize=9;fontStyle=2;fontColor=#999999;" vertex="1" connectable="0" as="label"><mxGeometry relative="1" as="geometry" /></mxCell>
+        </mxCell>
+
+        <!-- ==================== SECURITY ANNOTATIONS ==================== -->
+        <mxCell id="sec-cors" value="CORS locked to CloudFront domain (Phase 8)" style="text;html=1;fontSize=9;fontStyle=2;fontColor=#CC0000;align=center;" vertex="1" parent="1">
+          <mxGeometry x="420" y="520" width="160" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="sec-oac" value="OAC — no public S3 access" style="text;html=1;fontSize=9;fontStyle=2;fontColor=#CC0000;align=center;" vertex="1" parent="1">
+          <mxGeometry x="160" y="440" width="140" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="sec-s3" value="Block all public access, PII redacted" style="text;html=1;fontSize=9;fontStyle=2;fontColor=#CC0000;align=center;" vertex="1" parent="1">
+          <mxGeometry x="1190" y="690" width="180" height="25" as="geometry" />
+        </mxCell>
+
+        <!-- ==================== LEGEND ==================== -->
+        <mxCell id="legend-box" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="780" y="680" width="340" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-title" value="Legend" style="text;html=1;fontSize=13;fontStyle=1;align=center;" vertex="1" parent="1">
+          <mxGeometry x="910" y="685" width="80" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-blue" value="" style="endArrow=classic;strokeColor=#0073BB;strokeWidth=2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="800" y="725" as="sourcePoint" />
+            <mxPoint x="870" y="725" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="legend-blue-label" value="User Query Flow (1-8)" style="text;html=1;fontSize=11;fontColor=#0073BB;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="880" y="715" width="220" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-blue-dash" value="" style="endArrow=classic;strokeColor=#0073BB;strokeWidth=2;dashed=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="800" y="750" as="sourcePoint" />
+            <mxPoint x="870" y="750" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="legend-blue-dash-label" value="Response / Return Flow" style="text;html=1;fontSize=11;fontColor=#0073BB;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="880" y="740" width="220" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-green" value="" style="endArrow=classic;strokeColor=#3F8624;strokeWidth=2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="800" y="775" as="sourcePoint" />
+            <mxPoint x="870" y="775" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="legend-green-label" value="Data Ingestion Flow (A-B)" style="text;html=1;fontSize=11;fontColor=#3F8624;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="880" y="765" width="220" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-gray" value="" style="endArrow=classic;strokeColor=#999999;strokeWidth=1;dashed=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="800" y="800" as="sourcePoint" />
+            <mxPoint x="870" y="800" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="legend-gray-label" value="Monitoring / Logging" style="text;html=1;fontSize=11;fontColor=#999999;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="880" y="790" width="220" height="20" as="geometry" />
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

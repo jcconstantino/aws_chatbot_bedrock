@@ -1,0 +1,104 @@
+TRAINING AND DEVELOPMENT PROGRAM
+=================================
+Company: Acme Corporation
+Effective Date: January 1, 2026
+
+OVERVIEW
+--------
+Acme Corporation is committed to the continuous growth and development of its employees. The Training and Development Program provides opportunities for skill enhancement, career advancement, and professional certification.
+
+TRAINING TYPES
+--------------
+1. Mandatory Training (required for all employees):
+   - Data Privacy and Security Awareness (annual, online, 2 hours)
+   - Anti-Sexual Harassment Seminar (annual, online, 1 hour)
+   - Fire Safety and Emergency Procedures (annual, on-site, 1 hour)
+   - Code of Conduct Refresher (annual, online, 30 minutes)
+
+2. Role-Based Training (assigned by department head):
+   - Technical skills training specific to your role
+   - Software and tools training (e.g., Jira, AWS, Salesforce)
+   - Process and compliance training for regulated functions
+
+3. Leadership Development (for managers and high-potential employees):
+   - New Manager Bootcamp (3-day program for first-time managers)
+   - Executive Leadership Program (6-month program for directors and above)
+   - Coaching and Mentoring Skills Workshop (2 days)
+
+4. Elective Training (employee-initiated):
+   - Employees may request training courses relevant to their role or career goals
+   - Subject to supervisor approval and budget availability
+   - Maximum of 3 elective training requests per year
+
+HOW TO REQUEST TRAINING
+-----------------------
+1. Log in to HRIS portal
+2. Go to "My Training" > "Request Training"
+3. Fill in: Training name, provider, dates, cost, and justification
+4. Submit — your supervisor will be notified for approval
+5. Upon approval, HR coordinates enrollment and payment
+6. After completion, upload your certificate to HRIS
+
+TRAINING BUDGET
+---------------
+Each department has an annual training budget:
+- Individual allocation: PHP 20,000 per employee per year
+- Unused budget does not carry over to the next year
+- Budget covers: Registration fees, training materials, travel (if applicable)
+
+CERTIFICATION REIMBURSEMENT
+----------------------------
+The company reimburses certification exam fees for industry-recognized certifications relevant to your role:
+
+Eligible certifications include (but are not limited to):
+- AWS Certified Solutions Architect / Developer / SysOps
+- PMP (Project Management Professional)
+- ITIL Foundation / Practitioner
+- Certified ScrumMaster (CSM)
+- Google Cloud Professional certifications
+- Microsoft Azure certifications
+- CISSP / CISA (for security roles)
+- CPA / CMA (for finance roles)
+
+Reimbursement policy:
+- First attempt: 100% reimbursement upon passing
+- Second attempt: 50% reimbursement upon passing
+- Third attempt: Not reimbursable
+- Maximum reimbursement: PHP 30,000 per certification
+
+To claim: Submit the certification result and receipt through HRIS > My Training > Certification Reimbursement.
+
+TRAINING RECORDS
+----------------
+All completed training is recorded in your HRIS profile under "My Training" > "Training History". This includes:
+- Training name and provider
+- Date completed
+- Certificate (if uploaded)
+- Hours/credits earned
+
+Managers can view their team's training records for compliance tracking.
+
+TRAINING CALENDAR 2026
+----------------------
+January: Data Privacy Awareness (mandatory, all employees)
+February: New Manager Bootcamp (Batch 1)
+March: Fire Safety Drill (all offices)
+April: Technical Skills Week (department-specific)
+May: Anti-Harassment Seminar (mandatory, all employees)
+June: Leadership Development Program kickoff
+July: Mid-Year Skills Assessment
+August: New Manager Bootcamp (Batch 2)
+September: Innovation and Design Thinking Workshop
+October: Cybersecurity Awareness Month activities
+November: Year-End Performance Coaching for Managers
+December: Training needs assessment for 2027
+
+STUDY LEAVE
+-----------
+Employees pursuing graduate degrees or professional certifications may apply for study leave:
+- Up to 5 days per year (paid) for exam preparation or thesis defense
+- Must be relevant to current role or career path within the company
+- Requires supervisor and HR approval
+- Submit proof of enrollment or exam schedule
+
+Apply through HRIS > My Leave > Study Leave.

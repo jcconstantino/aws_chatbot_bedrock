@@ -1,0 +1,80 @@
+PAYROLL AND COMPENSATION GUIDE
+==============================
+Company: Acme Corporation
+Effective Date: January 1, 2026
+
+PAY SCHEDULE
+------------
+Employees are paid semi-monthly:
+- 1st cutoff: 1st to 15th of the month — paid on the 20th
+- 2nd cutoff: 16th to end of month — paid on the 5th of the following month
+
+If payday falls on a weekend or holiday, salary is released on the last working day before payday.
+
+SALARY STRUCTURE
+----------------
+Salaries are determined by job grade and position level:
+
+Grade 1 (Entry Level / Junior): PHP 18,000 - PHP 25,000 per month
+Grade 2 (Associate): PHP 25,001 - PHP 35,000 per month
+Grade 3 (Senior / Specialist): PHP 35,001 - PHP 50,000 per month
+Grade 4 (Manager): PHP 50,001 - PHP 75,000 per month
+Grade 5 (Director): PHP 75,001 - PHP 120,000 per month
+Grade 6 (VP and above): PHP 120,001 and above
+
+Salary reviews are conducted annually during the performance review cycle (March). Merit increases range from 3% to 10% based on performance rating.
+
+PAYSLIP
+-------
+Payslips are available through the HRIS portal under "My Payroll" > "Payslip History". Payslips are uploaded 1 day before payday. Each payslip shows:
+- Basic salary
+- Overtime pay
+- Allowances (transportation, meal, communication)
+- Deductions (SSS, PhilHealth, Pag-IBIG, withholding tax)
+- Net pay
+
+To download a payslip: Log in to HRIS > My Payroll > Payslip History > Select pay period > Click "Download PDF".
+
+OVERTIME
+--------
+Overtime must be pre-approved by the supervisor through the HRIS portal. Overtime rates:
+- Regular day overtime: 125% of hourly rate
+- Rest day overtime: 130% of hourly rate
+- Holiday overtime: 200% of hourly rate
+- Rest day + holiday: 260% of hourly rate
+
+Overtime is computed per hour. Minimum overtime filing is 1 hour. Overtime requests must be filed within 2 working days of the overtime rendered.
+
+MANDATORY DEDUCTIONS
+--------------------
+1. SSS (Social Security System): Employee share is based on the SSS contribution table. The company matches the employer share.
+2. PhilHealth: Employee share is 2.25% of basic salary (capped per PhilHealth schedule). Company matches.
+3. Pag-IBIG (HDMF): Employee share is PHP 100 for salaries up to PHP 1,500; PHP 200 for salaries above PHP 1,500. Company matches up to PHP 200.
+4. Withholding Tax: Computed based on BIR tax table. Tax-exempt threshold is PHP 250,000 annual taxable income.
+
+ALLOWANCES
+----------
+Regular employees receive the following monthly allowances:
+- Transportation Allowance: PHP 2,000
+- Meal Allowance: PHP 2,000
+- Communication Allowance: PHP 500 (PHP 1,500 for managers and above)
+
+Allowances are non-taxable up to the BIR de minimis limits.
+
+13TH MONTH PAY
+--------------
+All employees are entitled to 13th month pay, computed as: Total basic salary earned during the year divided by 12. Released on or before December 20 each year. Employees who resign or are separated mid-year receive pro-rated 13th month pay in their final pay.
+
+SALARY LOAN
+-----------
+Regular employees with at least 1 year of service may apply for a salary loan:
+- Maximum amount: 2x monthly salary
+- Interest rate: 6% per annum (0.5% per month)
+- Repayment: Deducted from salary over 12 months
+- Only 1 active salary loan at a time
+
+Apply through HRIS > My Payroll > Salary Loan Application.
+
+TAX CERTIFICATE (BIR 2316)
+---------------------------
+The annual tax certificate (BIR Form 2316) is available for download in the HRIS portal by January 31 of the following year. Go to My Payroll > Tax Documents > Select year > Download.

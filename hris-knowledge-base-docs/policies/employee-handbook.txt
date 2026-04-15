@@ -1,0 +1,100 @@
+EMPLOYEE HANDBOOK
+=================
+Company: Acme Corporation
+Effective Date: January 1, 2026
+Version: 3.0
+
+ABOUT THE COMPANY
+-----------------
+Acme Corporation is a technology solutions company founded in 2005. We specialize in enterprise software, cloud services, and digital transformation consulting. Our headquarters is located at 123 Business Avenue, Metro City. We have regional offices in Cebu, Davao, and Clark.
+
+Our mission is to empower businesses through innovative technology solutions. We currently employ over 500 full-time employees across all offices.
+
+EMPLOYMENT TYPES
+----------------
+Acme Corporation recognizes the following employment types:
+
+1. Regular Employee — Full-time employees who have completed the probationary period (6 months). Entitled to all company benefits.
+2. Probationary Employee — New hires within their first 6 months. Entitled to statutory benefits and pro-rated leave credits.
+3. Project-Based Employee — Hired for a specific project with a defined duration. Entitled to statutory benefits.
+4. Part-Time Employee — Works fewer than 40 hours per week. Benefits are pro-rated based on hours worked.
+5. Intern — Students or fresh graduates on a 3-6 month internship program. Receives a monthly stipend.
+
+WORK SCHEDULE
+-------------
+Standard work hours are Monday to Friday, 8:00 AM to 5:00 PM, with a 1-hour lunch break from 12:00 PM to 1:00 PM. This totals 40 hours per week.
+
+Flexible work arrangements are available:
+- Flexitime: Employees may start between 7:00 AM and 10:00 AM, with corresponding end times (4:00 PM to 7:00 PM), subject to manager approval.
+- Compressed Work Week: Work 4 days at 10 hours per day (Monday to Thursday), subject to department head approval.
+- Remote Work: Eligible employees may work from home up to 3 days per week. See the Remote Work Policy for details.
+
+Core hours (when all employees must be available) are 10:00 AM to 3:00 PM, regardless of flexible arrangement.
+
+ATTENDANCE AND PUNCTUALITY
+--------------------------
+Employees are expected to report to work on time. The following rules apply:
+
+- Tardiness: Arriving more than 15 minutes after scheduled start time is considered tardy. Three instances of tardiness in a month will result in a written warning.
+- Undertime: Leaving before the scheduled end time without approval is considered undertime and will be deducted from salary.
+- Absence Without Leave (AWOL): Failing to report to work without filing a leave request or notifying your supervisor. Three consecutive days of AWOL is grounds for termination.
+
+All attendance is tracked through the HRIS biometric system. Employees must clock in and clock out daily.
+
+DRESS CODE
+----------
+Business casual attire is required Monday through Thursday. Fridays are casual dress days. Employees in client-facing roles must wear business formal when meeting with clients.
+
+Guidelines:
+- Acceptable: Collared shirts, blouses, slacks, closed-toe shoes, modest dresses
+- Not acceptable: Flip-flops, tank tops, shorts, torn jeans, offensive graphics on clothing
+- Casual Friday: Jeans, sneakers, and polo shirts are acceptable
+
+COMPANY PROPERTY
+----------------
+Employees are issued company property including laptops, ID badges, and access cards. All company property must be returned upon separation from the company. Loss or damage to company property due to negligence may result in salary deduction equivalent to the replacement cost.
+
+RESIGNATION AND SEPARATION
+---------------------------
+Employees who wish to resign must submit a written resignation letter to their immediate supervisor and HR at least 30 days before the intended last day of work. The 30-day notice period is required to ensure proper turnover of responsibilities.
+
+Clearance process:
+1. Submit resignation letter to supervisor and HR
+2. Supervisor acknowledges and sets last working day
+3. Employee completes turnover of tasks and documentation
+4. Employee returns all company property (laptop, ID, access cards)
+5. HR processes clearance form signed by all departments
+6. Final pay is released within 30 days after clearance completion
+
+Final pay includes:
+- Remaining salary for days worked
+- Pro-rated 13th month pay
+- Unused leave credits (convertible to cash for regular employees)
+- Any pending reimbursements
+
+GRIEVANCE PROCEDURE
+-------------------
+Employees who have workplace concerns or complaints should follow this process:
+
+Step 1: Discuss the concern with your immediate supervisor.
+Step 2: If unresolved, submit a written grievance to the HR Department.
+Step 3: HR will investigate and schedule a meeting with all parties within 5 working days.
+Step 4: HR will issue a resolution within 10 working days of the meeting.
+Step 5: If the employee is not satisfied, they may escalate to the Grievance Committee (composed of senior management and employee representatives).
+
+All grievances are treated confidentially. Retaliation against employees who file grievances is strictly prohibited.
+
+ANTI-HARASSMENT POLICY
+-----------------------
+Acme Corporation has zero tolerance for harassment of any kind, including but not limited to:
+- Sexual harassment (verbal, physical, or visual)
+- Bullying or intimidation
+- Discrimination based on gender, age, religion, ethnicity, disability, or sexual orientation
+
+Employees who experience or witness harassment should report it immediately to HR or use the anonymous reporting hotline at extension 9999. All reports are investigated promptly and confidentially. Confirmed cases of harassment will result in disciplinary action up to and including termination.
+
+CONFIDENTIALITY AND DATA PRIVACY
+---------------------------------
+Employees must maintain the confidentiality of company information, client data, and proprietary systems. Sharing confidential information with unauthorized parties is a serious offense that may result in termination and legal action.
+
+Under the Data Privacy Act, employees have the right to access their personal data held by the company. Requests should be directed to the Data Privacy Officer at privacy@acmecorp.com.

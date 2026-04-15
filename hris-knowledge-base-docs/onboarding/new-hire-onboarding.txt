@@ -1,0 +1,86 @@
+NEW HIRE ONBOARDING GUIDE
+=========================
+Company: Acme Corporation
+Effective Date: January 1, 2026
+
+WELCOME TO ACME CORPORATION
+----------------------------
+Congratulations on joining Acme Corporation! This guide will walk you through everything you need to know during your first 30 days.
+
+PRE-EMPLOYMENT REQUIREMENTS
+----------------------------
+Please submit the following documents to HR on or before your first day:
+1. NBI Clearance (original, dated within 6 months)
+2. SSS E-1 form or SSS ID
+3. PhilHealth MDR (Member Data Record)
+4. Pag-IBIG MID Number
+5. TIN (Tax Identification Number) — if you don't have one, HR will assist you
+6. Birth certificate (PSA copy)
+7. Transcript of Records or Diploma (photocopy)
+8. 2x2 ID photos (4 pieces)
+9. Medical exam results from company-accredited clinic
+10. Previous employer's BIR 2316 (Certificate of Compensation) if applicable
+
+FIRST DAY CHECKLIST
+-------------------
+- Report to HR at 8:30 AM (30 minutes before regular start time)
+- Bring all pre-employment documents
+- Receive your company ID and building access card
+- IT will issue your laptop, email account, and system access
+- HR orientation (9:00 AM - 12:00 PM): Company overview, policies, benefits, HRIS walkthrough
+- Meet your team and supervisor (1:00 PM)
+- Workspace setup and IT systems tour (2:00 PM)
+- End of day check-in with supervisor (4:30 PM)
+
+FIRST WEEK
+----------
+Day 1: HR orientation + team introduction
+Day 2-3: Department-specific training and system access setup
+Day 4: Shadow a team member / buddy system pairing
+Day 5: One-on-one with supervisor to set 30-60-90 day goals
+
+HRIS PORTAL SETUP
+-----------------
+1. You will receive an email with your HRIS login credentials on Day 1
+2. Log in at https://hris.acmecorp.com
+3. Complete your employee profile (emergency contacts, bank details for payroll, tax info)
+4. Upload your profile photo
+5. Review and acknowledge company policies (Employee Handbook, Code of Conduct)
+6. Enroll your dependents for HMO (available upon regularization)
+
+BUDDY SYSTEM
+------------
+Every new hire is assigned a buddy — an experienced employee from your team who will:
+- Help you navigate the office and systems
+- Answer day-to-day questions
+- Introduce you to colleagues across departments
+- Check in with you weekly for your first month
+
+Your buddy will be introduced on your first day.
+
+PROBATIONARY PERIOD
+-------------------
+The probationary period is 6 months from your start date. During this time:
+- You will have performance check-ins at 30, 60, and 90 days with your supervisor
+- A formal evaluation is conducted at the end of month 5
+- Regularization is confirmed by HR based on supervisor recommendation
+- Upon regularization, you gain access to full benefits (HMO, retirement plan, salary loan eligibility)
+
+If performance is unsatisfactory, the probationary period may be extended by up to 2 months or employment may be terminated with notice.
+
+KEY CONTACTS
+------------
+HR Department: hr@acmecorp.com / Extension 1001
+IT Helpdesk: ithelpdesk@acmecorp.com / Extension 2001
+Facilities: facilities@acmecorp.com / Extension 3001
+Employee Assistance Program: eap@acmecorp.com / (02) 8888-1234
+Building Security: Extension 9001
+
+IMPORTANT SYSTEMS
+-----------------
+- HRIS Portal: https://hris.acmecorp.com (leave, payroll, benefits, requests)
+- Email: Microsoft Outlook (via Microsoft 365)
+- Chat: Slack (download from IT or https://acmecorp.slack.com)
+- Video Calls: Zoom (licensed account provided by IT)
+- VPN: Required for remote access to internal systems. Setup guide provided by IT on Day 1.
+- Project Management: Jira (access granted by your team lead)

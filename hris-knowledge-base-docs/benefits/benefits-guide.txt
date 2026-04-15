@@ -1,0 +1,82 @@
+EMPLOYEE BENEFITS GUIDE
+=======================
+Company: Acme Corporation
+Effective Date: January 1, 2026
+
+HEALTH INSURANCE (HMO)
+----------------------
+All regular employees and their dependents are covered by the company HMO plan through MediCard.
+
+Coverage:
+- Employee: Fully paid by the company
+- Dependents (spouse + up to 2 children): 50% subsidized by the company, 50% employee share deducted from salary
+
+Plan Options:
+- Plan A (Standard): PHP 150,000 Maximum Benefit Limit (MBL) per illness per year. Covers inpatient, outpatient, emergency, and dental (basic).
+- Plan B (Enhanced): PHP 250,000 MBL. Includes all Plan A benefits plus annual physical exam, optical (PHP 5,000), and preventive care.
+- Plan C (Executive): PHP 500,000 MBL. For managers and above. Includes all Plan B benefits plus private room, executive check-up, and mental health coverage (10 sessions per year).
+
+Enrollment:
+- New hires are enrolled upon regularization (after 6 months)
+- Open enrollment period is every May. Changes take effect June 1.
+- To enroll or change plans: HRIS > My Benefits > HMO > Enroll/Change Plan
+
+How to Use:
+- Present your MediCard ID at any accredited hospital or clinic
+- For the list of accredited providers: HRIS > My Benefits > HMO > Provider Directory
+- For reimbursement of non-accredited providers: Submit claim form + receipts to HR within 30 days
+
+LIFE AND ACCIDENT INSURANCE
+----------------------------
+All regular employees are covered by group life and accident insurance:
+- Life Insurance: 12x monthly basic salary (death benefit)
+- Accidental Death and Dismemberment (AD&D): 12x monthly basic salary
+- Total Permanent Disability: 12x monthly basic salary
+
+Beneficiaries should be designated through HRIS > My Benefits > Insurance > Update Beneficiaries.
+
+RETIREMENT PLAN
+---------------
+Acme Corporation offers a defined contribution retirement plan:
+- Eligibility: Regular employees with at least 1 year of service
+- Company contribution: 5% of monthly basic salary
+- Employee contribution: Optional, up to 5% of monthly basic salary (pre-tax)
+- Vesting: 100% vested after 5 years of service. Partial vesting: 20% per year.
+
+Retirement age is 60 (optional) or 65 (mandatory). Early retirement is available at age 50 with at least 10 years of service.
+
+To view your retirement fund balance: HRIS > My Benefits > Retirement Plan.
+
+EMPLOYEE ASSISTANCE PROGRAM (EAP)
+----------------------------------
+Free and confidential counseling services for employees and immediate family:
+- Mental health counseling (up to 6 sessions per year)
+- Financial counseling
+- Legal consultation
+- Stress management workshops
+
+Contact: EAP hotline at (02) 8888-1234 or email eap@acmecorp.com. Available 24/7.
+
+WELLNESS PROGRAM
+----------------
+- Annual physical exam (covered under HMO Plan B and C)
+- Gym membership subsidy: PHP 1,500/month reimbursement with receipts
+- Wellness Fridays: Monthly wellness activities (yoga, meditation, health talks)
+- Flu vaccination: Free annual flu shots every October
+
+RICE SUBSIDY
+------------
+All employees receive a monthly rice subsidy of PHP 2,000 (non-taxable, included in payroll).
+
+UNIFORM ALLOWANCE
+-----------------
+Employees receive an annual uniform allowance of PHP 6,000, released every January. Non-taxable up to BIR de minimis limit.
+
+COMPANY EVENTS AND PERKS
+-------------------------
+- Annual company outing (fully sponsored)
+- Year-end party with raffle prizes
+- Service awards: 5 years (PHP 10,000 gift), 10 years (PHP 25,000 + extra 5 VL days), 15 years (PHP 50,000), 20 years (PHP 100,000 + 1 week paid vacation)
+- Birthday gift: PHP 1,000 gift card
+- Wedding gift: PHP 3,000
+- Newborn gift: PHP 3,000

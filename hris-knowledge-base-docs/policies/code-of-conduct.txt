@@ -1,0 +1,72 @@
+CODE OF CONDUCT
+===============
+Company: Acme Corporation
+Effective Date: January 1, 2026
+
+PURPOSE
+-------
+This Code of Conduct outlines the standards of behavior expected from all employees of Acme Corporation.
+
+CORE VALUES
+-----------
+1. Integrity — We act honestly and ethically in all business dealings.
+2. Respect — We treat colleagues, clients, and partners with dignity and respect.
+3. Excellence — We strive for quality in everything we do.
+4. Collaboration — We work together as a team to achieve shared goals.
+5. Innovation — We embrace new ideas and continuous improvement.
+
+PROFESSIONAL CONDUCT
+--------------------
+Employees are expected to:
+- Perform duties with diligence and competence
+- Follow company policies and procedures
+- Respect the chain of command while maintaining open communication
+- Be punctual and reliable
+- Maintain a clean and organized workspace
+- Use company resources responsibly and for business purposes only
+
+CONFLICT OF INTEREST
+--------------------
+Employees must avoid situations where personal interests conflict with company interests. Examples include:
+- Owning a significant stake in a competitor or supplier
+- Accepting gifts or favors from vendors that exceed PHP 2,000 in value
+- Engaging in outside employment that interferes with job performance
+- Using company resources for personal business
+
+Employees must disclose any potential conflicts of interest to their supervisor and HR in writing.
+
+USE OF COMPANY SYSTEMS
+----------------------
+Company computers, email, and internet access are provided for business use. Limited personal use is permitted during breaks. The following are prohibited:
+- Accessing inappropriate or illegal websites
+- Downloading unauthorized software
+- Using company email for personal business or chain messages
+- Sharing login credentials with others
+
+The company reserves the right to monitor all activity on company systems.
+
+SOCIAL MEDIA POLICY
+-------------------
+Employees may use personal social media accounts but must not:
+- Post confidential company information
+- Speak on behalf of the company without authorization
+- Post content that could damage the company's reputation
+- Harass or disparage colleagues, clients, or competitors online
+
+DISCIPLINARY ACTIONS
+--------------------
+Violations of the Code of Conduct will result in disciplinary action based on severity:
+
+1st Offense (Minor): Verbal warning documented in employee file
+2nd Offense (Minor): Written warning
+3rd Offense (Minor): Suspension without pay (1-5 days)
+4th Offense (Minor) or 1st Offense (Major): Termination
+
+Major offenses warranting immediate termination include:
+- Theft or fraud
+- Physical violence
+- Sexual harassment
+- Falsification of company records
+- Unauthorized disclosure of confidential information
+
+All disciplinary proceedings follow due process. Employees have the right to explain their side before any action is taken.

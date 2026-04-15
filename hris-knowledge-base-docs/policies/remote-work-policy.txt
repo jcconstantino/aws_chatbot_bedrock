@@ -1,0 +1,39 @@
+REMOTE WORK POLICY
+==================
+Company: Acme Corporation
+Effective Date: April 15, 2026
+
+ELIGIBILITY
+-----------
+Remote work is available to regular employees who have completed their probationary period (6 months), hold a role that can be performed remotely, have a satisfactory performance rating, and have a stable internet connection (minimum 25 Mbps).
+
+ARRANGEMENTS
+------------
+1. Hybrid (Standard): Work from home up to 3 days per week. On-site at least 2 days.
+2. Fully Remote: 5 days per week from home. Select roles only, requires VP approval.
+3. Temporary Remote: Short-term for medical or family emergencies.
+
+HOW TO APPLY
+------------
+1. Discuss with your immediate supervisor
+2. Submit a Remote Work Request through the HRIS portal under "My Requests"
+3. Supervisor approves/denies within 3 working days
+4. HR confirms and updates your schedule
+
+EXPECTATIONS
+------------
+- Available during core hours (10:00 AM to 3:00 PM)
+- Attend meetings via video call with camera on
+- Respond to messages within 30 minutes during work hours
+- Use company VPN for internal systems
+- Clock in/out through the HRIS mobile app
+
+EQUIPMENT
+---------
+Company provides: Laptop, VPN access, licensed software (Microsoft 365, Slack, Zoom).
+Employee responsible for: Internet, electricity, desk and chair.
+One-time Remote Work Setup Allowance of PHP 5,000 available. Submit reimbursement through HRIS with receipts.
+
+REVOCATION
+----------
+Remote work may be revoked if performance declines, employee is unreachable during core hours, or business needs require on-site presence. 5 working days written notice will be given.
